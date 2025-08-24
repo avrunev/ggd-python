@@ -16,7 +16,7 @@ try:
     
     # Инициализация переменных для проверок
     length_ok = None  # Начинаем с None
-    has_digit = False  # Булевские флаги
+    has_digit = False  # Флаги
     has_letter = False
     has_upper = False
     has_lower = False
